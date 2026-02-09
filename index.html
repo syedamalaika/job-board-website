@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobFinder | Find Your Next Career Move</title>
+    <meta name="description" content="Discover thousands of job opportunities in tech, design, and marketing. Build your career with JobFinder.">
+    <meta name="keywords" content="jobs, career, vacancy, tech jobs, remote work">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo" id="header-logo">JobFinder</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Find Jobs</a></li>
+                    <li><a href="#">Explore Companies</a></li>
+                    <li><a href="#">Career Insights</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#" class="btn-post">Post a Job</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Find your next <br>dream job</h1>
+            <p>The #1 job board for tech and creative professionals. Discover your next career move among 5,000+ listings.</p>
+            
+            <div style="display: flex; justify-content: center; gap: 2rem; opacity: 0.6; grayscale: 100%; flex-wrap: wrap;">
+                <span>Used by:</span>
+                <span style="font-weight: 800;">GOOGLE</span>
+                <span style="font-weight: 800;">META</span>
+                <span style="font-weight: 800;">AMAZON</span>
+                <span style="font-weight: 800;">AIRBNB</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Recently Viewed Section -->
+        <section class="recent-section view-hidden" id="recent-view-section">
+            <div class="container">
+                <h2>
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    Recently Viewed
+                </h2>
+                <div class="recent-grid" id="recent-listings">
+                    <!-- Recently viewed injected here -->
+                </div>
+            </div>
+        </section>
+
+        <section class="listings-section">
+            <!-- Navigation Tabs -->
+            <div class="listing-tabs">
+                <button class="tab-btn active" id="tab-all">All Listings</button>
+                <button class="tab-btn" id="tab-saved">
+                    Saved Jobs 
+                    <span id="saved-count" style="font-size: 0.75rem; background: var(--primary); color: white; padding: 2px 6px; border-radius: 10px; margin-left: 4px; display: none;">0</span>
+                </button>
+            </div>
+
+            <div class="section-header" id="list-header">
+                <h2>Featured Job Listings</h2>
+                <a href="#" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">View all jobs &rarr;</a>
+            </div>
+
+            <!-- Filter Bar Section (Hidden in Saved view) -->
+            <div class="filter-container" id="filter-bar">
+                <div class="filter-group">
+                    <label for="search-input">Search Jobs</label>
+                    <input type="text" id="search-input" placeholder="Search by title or company...">
+                </div>
+                <div class="filter-group">
+                    <label for="location-filter">Location</label>
+                    <select id="location-filter">
+                        <option value="all">All Locations</option>
+                        <option value="San Francisco, CA">San Francisco, CA</option>
+                        <option value="Remote">Remote</option>
+                        <option value="New York, NY">New York, NY</option>
+                        <option value="Austin, TX">Austin, TX</option>
+                        <option value="Chicago, IL">Chicago, IL</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="type-filter">Job Type</label>
+                    <select id="type-filter">
+                        <option value="all">All Types</option>
+                        <option value="Full-time">Full-time</option>
+                        <option value="Part-time">Part-time</option>
+                        <option value="Remote">Remote</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="job-grid" id="job-listings">
+                <!-- Data will be injected here via JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background: white; border-top: 1px solid var(--border-color); padding: 3rem 0; margin-top: 4rem;">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
+                <div>
+                    <a href="index.html" class="logo" style="margin-bottom: 1rem; display: block;">JobFinder</a>
+                    <p style="color: var(--text-muted); max-width: 300px;">Helping professionals find their next career move with ease and efficiency.</p>
+                </div>
+                <div style="display: flex; gap: 4rem;">
+                    <ul style="list-style: none;">
+                        <li style="font-weight: 700; margin-bottom: 1rem;">Platform</li>
+                        <li><a href="#" style="color: var(--text-muted); text-decoration: none;">Browse Jobs</a></li>
+                        <li><a href="#" style="color: var(--text-muted); text-decoration: none;">Companies</a></li>
+                    </ul>
+                    <ul style="list-style: none;">
+                        <li style="font-weight: 700; margin-bottom: 1rem;">Support</li>
+                        <li><a href="#" style="color: var(--text-muted); text-decoration: none;">Help Center</a></li>
+                        <li><a href="#" style="color: var(--text-muted); text-decoration: none;">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div style="border-top: 1px solid var(--border-color); margin-top: 3rem; padding-top: 2rem; text-align: center; color: var(--text-muted); font-size: 0.875rem;">
+                &copy; 2026 JobFinder. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="main.js"></script>
+</body>
+</html>
